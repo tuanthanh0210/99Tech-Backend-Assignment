@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "name": "express-typeorm-crud-api",
+      "script": "yarn start:prod",
+      "log_date_format": "YYYY-MM-DD HH:mm:ss",
+      "autorestart": false,
+      "watch": false,
+      "timezone": "UTC"
+    }
+  ]
+}
